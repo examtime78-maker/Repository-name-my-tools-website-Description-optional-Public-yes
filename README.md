@@ -1,2 +1,3 @@
-# Repository-name-my-tools-website-Description-optional-Public-yes
-Repository name: my-tools-website Description: optional Public: yes
+# Repository name: (https://solvedial.online/)
+Description: optional
+Public: yes
